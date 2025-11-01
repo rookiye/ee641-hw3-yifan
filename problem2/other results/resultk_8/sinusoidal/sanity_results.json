@@ -1,0 +1,8 @@
+{
+  "mode": "sanity_kbatches",
+  "K": 8,
+  "epochs": 20,
+  "lr": 0.001,
+  "best_acc": 0.828125,
+  "total_steps": 160
+}

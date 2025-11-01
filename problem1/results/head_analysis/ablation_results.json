@@ -1,0 +1,29 @@
+{
+  "baseline": 0.4115,
+  "heads": {
+    "enc_self_L0_H0": 0.0025,
+    "enc_self_L0_H1": 0.0635,
+    "enc_self_L0_H2": 0.2555,
+    "enc_self_L0_H3": 0.3645,
+    "enc_self_L1_H0": 0.397,
+    "enc_self_L1_H1": 0.372,
+    "enc_self_L1_H2": 0.4115,
+    "enc_self_L1_H3": 0.412,
+    "dec_self_L0_H0": 0.406,
+    "dec_self_L0_H1": 0.41,
+    "dec_self_L0_H2": 0.4115,
+    "dec_self_L0_H3": 0.407,
+    "dec_cross_L0_H0": 0.4115,
+    "dec_cross_L0_H1": 0.4115,
+    "dec_cross_L0_H2": 0.411,
+    "dec_cross_L0_H3": 0.4115,
+    "dec_self_L1_H0": 0.4115,
+    "dec_self_L1_H1": 0.4115,
+    "dec_self_L1_H2": 0.411,
+    "dec_self_L1_H3": 0.4115,
+    "dec_cross_L1_H0": 0.4115,
+    "dec_cross_L1_H1": 0.4115,
+    "dec_cross_L1_H2": 0.4115,
+    "dec_cross_L1_H3": 0.248
+  }
+}
